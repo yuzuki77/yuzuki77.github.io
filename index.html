@@ -1,30 +1,81 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>이력서 | Yuzuki</title>
-  <style>
-    body { font-family: -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-    h1 { border-bottom: 2px solid #222; padding-bottom: 8px; }
-    h2 { margin-top: 32px; color: #0366d6; }
-    .item { margin-bottom: 16px; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Yuzuki</title>
+  <link rel="stylesheet" href="./assets/style.css" />
 </head>
 <body>
-  <h1>이름 (또는 닉네임)</h1>
-  <p>한 줄 소개를 적어주세요.</p>
+  <main class="container">
+    <header>
+      <div>
+        <h1>이름 / Yuzuki</h1>
+        <p class="role">Frontend / TypeScript Developer</p>
+        <p class="summary">
+          사용자 경험과 유지보수성을 중시하는 개발자입니다. 명확한 타입 설계와 깔끔한 UI 구현에 관심이 있습니다.
+        </p>
+      </div>
+      <div class="contact">
+        <div><a href="mailto:your.email@example.com">your.email@example.com</a></div>
+        <div><a href="https://github.com/yuzuki77" target="_blank" rel="noreferrer">github.com/yuzuki77</a></div>
+        <div>Tokyo / Seoul</div>
+      </div>
+    </header>
 
-  <h2>경력 / 프로젝트</h2>
-  <div class="item">
-    <strong>회사 또는 프로젝트명</strong> (2024 - 현재)<br>
-    담당 업무나 주요 성과를 간단히 적습니다.
-  </div>
+    <section>
+      <h2>Experience</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">회사명 또는 역할</span>
+          <span class="entry-period">YYYY.MM – Present</span>
+        </div>
+        <div class="entry-sub">부서 / 근무 형태</div>
+        <ul>
+          <li>핵심 담당 업무와 기술 스택을 간결하게 작성합니다.</li>
+          <li>수치로 표현 가능한 개선 사항이나 성과를 적습니다.</li>
+        </ul>
+      </div>
+    </section>
 
-  <h2>기술 스택</h2>
-  <p>TypeScript, HTML/CSS, ...</p>
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">프로젝트명</span>
+          <span class="entry-period">YYYY – YYYY</span>
+        </div>
+        <div class="entry-sub">TypeScript · HTML/CSS · GitHub Pages</div>
+        <ul>
+          <li>어떤 문제를 해결했는지, 본인이 맡은 구현 범위를 정리합니다.</li>
+        </ul>
+      </div>
+    </section>
 
-  <h2>연락처</h2>
-  <p>Email: example@email.com</p>
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="tag">TypeScript</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">Git / GitHub</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Languages</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">학력 또는 자격 사항</span>
+          <span class="entry-period">YYYY – YYYY</span>
+        </div>
+        <div class="entry-sub">한국어 (Native) · 日本語 · English</div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="print-btn" type="button" onclick="window.print()">Save as PDF</button>
+    </div>
+  </main>
 </body>
 </html>
