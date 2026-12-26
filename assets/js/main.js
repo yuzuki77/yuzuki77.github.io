@@ -12,7 +12,7 @@
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===lang)});
     $('hd').innerHTML='<h1>'+C.name+'</h1><div class="role">'+d.role+'</div><p>'+d.summary+'</p><div class="links"><a href="'+C.github+'">GitHub</a>'+d.badges.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div>';
     $('pr').innerHTML='<h2>'+u.pr+'</h2><p>'+d.pr+'</p>';
-    $('sk').innerHTML='<h2>'+u.sk+'</h2><div><b>'+u.focusL+'</b>'+d.focus+'</div>'+C.skills.map(function(a,i){return '<div><b>'+u.skl[i]+'</b>'+chips(a)+'</div>'}).join('');
+    $('sk').innerHTML='<h2>'+u.sk+'</h2><div><b>'+u.focusL+'</b>'+d.focus+'</div>'+C.skills.map(function(a,i){return '<div><b>'+u.skl[i]+'</b>'+chips(a)+'</div>'}).join('')+'<div><b>'+u.langL+'</b>'+chips(d.langs)+'</div>';
     $('jobs').innerHTML='<h2>'+u.jobs+'</h2>'+C.jobs.map(function(c,i){
       var j=d.jobs[i];
       var meta=[c.s+' – '+(c.e||u.now),c.role,u.team.replace('{n}',c.team),j.ph].filter(Boolean).join(' ・ ');
